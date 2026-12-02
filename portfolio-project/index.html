@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+
+  <!-- Header & Navigation Bar -->
+  <header class="site-header">
+    <h1>My Portfolio</h1>
+    <nav class="navbar" aria-label="Main Navigation">
+      <ul class="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- About Me Section -->
+    <section id="about" class="section about-section">
+      <h2>About Me</h2>
+      <div class="profile-wrapper">
+        <img
+          src="/img.jpg"
+          alt="Profile avatar of John Doe"
+          class="profile-img"
+        />
+      </div>
+      <p class="bio-text">
+        Hello! My name is John Doe. I am learning web development and this is my first portfolio website.
+      </p>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+      <h2>My Skills</h2>
+      <table class="skills-table">
+        <thead>
+          <tr>
+            <th>Skill</th>
+            <th>Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <td>CSS</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>Learning</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+      <h2>My Projects</h2>
+
+      <article class="project-card">
+        <h3>Project 1</h3>
+        <p>A simple HTML &amp; CSS webpage.</p>
+      </article>
+
+      <article class="project-card">
+        <h3>Project 2</h3>
+        <p>Another awesome mini project.</p>
+      </article>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <h2>Contact Me</h2>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <label for="name">Name:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your name"
+            required
+            minlength="2"
+          />
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message:</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="Write your message"
+            required
+            minlength="5"
+          ></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-submit">Send</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+  </footer>
+
+  <!-- Fixed Back to Top Button -->
+  <a href="#top" class="back-to-top" aria-label="Back to top">&uarr; Back to Top</a>
+
+</body>
+</html>
